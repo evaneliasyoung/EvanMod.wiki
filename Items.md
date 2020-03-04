@@ -15,7 +15,7 @@
 ## Type
 Indicates the category of item.
 Possible values:
-* [Tool]()
+* [Tool](https://github.com/evaneliasyoung/EvanMod/wiki/Tools)
 * [Weapon]()
 * [Accessory]()
 * [Crafting Material]()
