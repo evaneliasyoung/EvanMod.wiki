@@ -3,4 +3,4 @@
 ## Multi-use Tools
 Some tools have combined functionality:
 
-![Pure Digging Claw](https://github.com/evaneliasyoung/EvanMod/raw/master/Items/Tools/PureDiggingClaw.png) [Pure Digging Claw](Pure Digging Claw)
+![Pure Digging Claw](https://github.com/evaneliasyoung/EvanMod/raw/master/Items/Tools/PureDiggingClaw.png) [Pure Digging Claw](https://github.com/evaneliasyoung/EvanMod/wiki/Pure-Digging-Claw)
